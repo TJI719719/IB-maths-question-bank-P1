@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>IB Math AA HL Question Bank (Paper 1)</title>
+  <link rel="stylesheet" href="app.css" />
+  <style>
+    .kbd { background:#e2e8f0;padding:.05rem .3rem;border-radius:.25rem;border:1px solid #cbd5e1; }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>IB Math AA HL Question Bank (Paper 1)</h1>
+    <p>Filter by <strong>Knowledge Code</strong> and <strong>Maximum Marks</strong>. Click a result to open the combined Question+Markscheme PDF.</p>
+  </header>
+
+  <section class="filters">
+    <div class="filter">
+      <label for="codeSelect">Knowledge code</label>
+      <select id="codeSelect">
+        <option value="">(All codes)</option>
+      </select>
+      <small>Tip: No need to hold <span class="kbd">Ctrl</span>/<span class="kbd">Cmd</span>; this is a simple one-choice list for reliability.</small>
+    </div>
+    <div class="filter">
+      <label for="marksOp">Max marks filter</label>
+      <div class="marks">
+        <select id="marksOp">
+          <option value="">(Any)</option>
+          <option value="=">=</option>
+          <option value=">=">≥</option>
+          <option value="<=">≤</option>
+        </select>
+        <input id="marksVal" type="number" min="0" step="1" placeholder="e.g. 6" />
+      </div>
+    </div>
+    <div class="filter actions">
+      <button id="applyBtn">Apply filters</button>
+      <button id="resetBtn" class="secondary">Reset</button>
+    </div>
+  </section>
+
+  <main>
+    <div id="resultsMeta"></div>
+    <ul id="results" class="results"></ul>
+  </main>
+
+  <footer>
+    <p>If you opened this page directly from your computer (file://), it still works because the data is embedded. For larger banks, consider hosting on SharePoint or GitHub Pages.</p>
+  </footer>
+
+  <script id="qb-data" type="application/json">[]</script>
+  <script src="app.js"></script>
+</body>
+</html>
